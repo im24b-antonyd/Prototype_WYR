@@ -6,8 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {
-    // This moves the finished game into Spring's static folder
-    outDir: '../src/main/resources/static',
+    outDir: 'dist',
     emptyOutDir: true,
   },
   server: {
