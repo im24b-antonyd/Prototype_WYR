@@ -79,13 +79,13 @@ export default function WYR() {
             <br/>
             <div className="flex flex-row justify-between w-1/4">
                 <button
-                    className="border-1-gray-300 border rounded-lg p-1"
+                    className="border-1-gray-300 border rounded-lg p-1 cursor-pointer"
                     onClick={fetchRandomQuestion}
                     disabled={loading}
                 >
                     {loading ? 'Loading...' : 'Get Random Question'}
                 </button>
-                <button className="border-1-gray-300 border rounded-lg p-1">create Question</button>
+                <button className="border-1-gray-300 border rounded-lg p-1 cursor-pointer">create Question</button>
             </div>
 
             {loading && <p>Loading...</p>}
